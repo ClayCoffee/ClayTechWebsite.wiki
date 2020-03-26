@@ -1,1 +1,1 @@
-Welcome to the ClayTechWebsite wiki!
+这里是粘土科技的第一个wiki.
